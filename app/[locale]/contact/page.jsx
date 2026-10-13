@@ -77,6 +77,14 @@ export default async function ContactPage({ params }) {
       <div className="mx-auto max-w-5xl px-4 pt-6 sm:px-6 sm:pt-8">
         <h1 className="text-3xl font-semibold tracking-tight text-zinc-900 sm:text-4xl">{copy.h1}</h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-zinc-700">{copy.intro}</p>
+        <div className="mt-8 grid max-w-5xl gap-6 md:grid-cols-2">
+          {copy.sections?.map((section) => (
+            <section key={section.h2} className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+              <h2 className="text-xl font-semibold text-zinc-900">{section.h2}</h2>
+              <p className="mt-3 leading-relaxed text-zinc-700">{section.text}</p>
+            </section>
+          ))}
+        </div>
       </div>
       <Contact />
       <Location />

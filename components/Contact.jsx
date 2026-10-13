@@ -75,7 +75,7 @@ export default function Contact() {
               <a
                 href={waUrl}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="nofollow noopener noreferrer"
                 className="font-medium text-zinc-900 underline decoration-zinc-400/80 underline-offset-4"
               >
                 {t("whatsappLabel")}

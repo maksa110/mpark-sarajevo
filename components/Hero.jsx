@@ -136,7 +136,7 @@ export default async function Hero() {
           <a
             href={whatsappUrl}
             target="_blank"
-            rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
             aria-label={t("whatsappAria")}
             title={t("whatsappLabel")}
             className="inline-flex min-h-[48px] items-center gap-2 rounded-2xl bg-white/10 px-5 text-base font-semibold text-white ring-1 ring-white/20 backdrop-blur transition hover:bg-white/15 hover:ring-white/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-lime/70 motion-reduce:transition-none"

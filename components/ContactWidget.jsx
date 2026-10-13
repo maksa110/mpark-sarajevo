@@ -5,7 +5,7 @@ import { MessageCircle, Phone, X } from "lucide-react";
 
 const PHONE_NUMBER = "+38761512152";
 const WHATSAPP_URL =
-  "https://wa.me/38761512152?text=Hello!%20I%20would%20like%20to%20reserve%20parking%20at%20mPark%20Sarajevo.";
+  "https://api.whatsapp.com/send?phone=38761512152&text=Hello!%20I%20would%20like%20to%20reserve%20parking%20at%20mPark%20Sarajevo.";
 const VIBER_URL = "viber://chat?number=%2B38761512152";
 const VIBER_FALLBACK_URL = "https://www.viber.com/en/download/";
 
@@ -105,7 +105,7 @@ export default function ContactWidget() {
           ref={firstActionRef}
           href={WHATSAPP_URL}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="nofollow noopener noreferrer"
           tabIndex={isOpen ? 0 : -1}
           aria-label="Contact M Park Sarajevo on WhatsApp"
           className={actionClass}

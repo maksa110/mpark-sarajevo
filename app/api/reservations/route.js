@@ -31,6 +31,8 @@ export const dynamic = "force-dynamic";
 /** Vercel Hobby default je 10s; povećaj u dashboardu ili ostavi default. */
 export const maxDuration = 30;
 
+const MIN_RESERVATION_MS = 2 * 24 * 60 * 60 * 1000;
+
 function validateDates(arrivalDate, arrivalTime, departureDate, departureTime) {
   if (!arrivalDate || !departureDate) return "Datumi su obavezni.";
   if (!arrivalTime || !departureTime)
@@ -56,6 +58,9 @@ function validateDates(arrivalDate, arrivalTime, departureDate, departureTime) {
   const nowSarajevo = `${nowParts.year}-${nowParts.month}-${nowParts.day}T${nowParts.hour}:${nowParts.minute}`;
   if (`${arrivalDate}T${arrivalTime}` < nowSarajevo) return "ARRIVAL_PAST";
   if (d <= a) return "Datum i vrijeme odlaska mora biti nakon dolaska.";
+  if (d.getTime() - a.getTime() < MIN_RESERVATION_MS) {
+    return "MINIMUM_RESERVATION_DURATION";
+  }
   return null;
 }
 
@@ -158,6 +163,15 @@ async function postReservation(request) {
       {
         errorCode: "ARRIVAL_PAST",
         error: "Datum i vrijeme dolaska ne mogu biti u prošlosti.",
+      },
+      { status: 400 }
+    );
+  }
+  if (dateErr === "MINIMUM_RESERVATION_DURATION") {
+    return NextResponse.json(
+      {
+        errorCode: "MINIMUM_RESERVATION_DURATION",
+        error: "Minimalno trajanje rezervacije je 2 dana.",
       },
       { status: 400 }
     );

@@ -21,7 +21,7 @@ export const localeMeta = {
   bs: {
     label: "Bosanski",
     flag: "\uD83C\uDDE7\uD83C\uDDE6",
-    htmlLang: "bs",
+    htmlLang: "bs-BA",
     ogLocale: "bs_BA",
   },
   en: {

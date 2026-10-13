@@ -20,6 +20,14 @@ const inputClass =
 const radioCard =
   "flex cursor-pointer items-start gap-3 rounded-2xl border border-zinc-200 bg-white px-4 py-3 text-sm font-medium text-zinc-800 shadow-sm transition hover:border-brand-lime has-[:checked]:border-brand-lime has-[:checked]:ring-2 has-[:checked]:ring-brand-lime/25";
 
+const MIN_RESERVATION_MS = 2 * 24 * 60 * 60 * 1000;
+
+function addDaysToDate(date, days) {
+  const [year, month, day] = date.split("-").map(Number);
+  const next = new Date(Date.UTC(year, month - 1, day + days));
+  return next.toISOString().slice(0, 10);
+}
+
 function getSarajevoNow() {
   const parts = Object.fromEntries(
     new Intl.DateTimeFormat("en-CA", {
@@ -121,7 +129,12 @@ export default function Booking() {
     const a = new Date(`${arrival}T${arrivalTime}`);
     const d = new Date(`${departure}T${departureTime}`);
     const arrivalIsPast = `${arrival}T${arrivalTime}` < getSarajevoNow().dateTime;
-    return !Number.isNaN(+a) && !Number.isNaN(+d) && !arrivalIsPast && d > a;
+    return (
+      !Number.isNaN(+a) &&
+      !Number.isNaN(+d) &&
+      !arrivalIsPast &&
+      d - a >= MIN_RESERVATION_MS
+    );
   }, [arrival, arrivalTime, departure, departureTime]);
 
   useEffect(() => {
@@ -225,6 +238,8 @@ export default function Booking() {
         e.dates = t("errors.ARRIVAL_PAST");
       } else if (d <= a) {
         e.dates = t("errors.datesOrder");
+      } else if (d - a < MIN_RESERVATION_MS) {
+        e.dates = t("errors.minimumDuration");
       }
     }
     setErrors(e);
@@ -347,6 +362,7 @@ export default function Booking() {
           </h2>
           <p className="mt-3 text-zinc-600">{t("lead")}</p>
           <p className="mt-2 text-sm text-zinc-500">{t("paymentNote")}</p>
+          <p className="mt-2 text-sm text-zinc-500">{t("liabilityNotice")}</p>
         </div>
         <div className="mx-auto mt-10 max-w-lg">
           <div className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm sm:p-8">
@@ -525,7 +541,7 @@ export default function Booking() {
                     name="departure"
                     type="date"
                     value={departure}
-                    min={arrival || today}
+                    min={arrival ? addDaysToDate(arrival, 2) : today}
                     onChange={(e) => setDeparture(e.target.value)}
                     className={inputClass}
                   />

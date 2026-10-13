@@ -29,6 +29,11 @@ import Toast from "@/components/admin/Toast";
 
 const COMPLETED_TOOLTIP = "Završene rezervacije se ne mogu brisati.";
 
+const RESERVATION_TAB = Object.freeze({
+  ACTIVE: "active",
+  COMPLETED: "completed",
+});
+
 function bookingLabel(status) {
   return status === BOOKING_STATUS.CANCELLED ? "Cancelled" : "Confirmed";
 }
@@ -86,6 +91,7 @@ export default function AdminDashboardPage() {
   const [updatingId, setUpdatingId] = useState(null);
   const [toast, setToast] = useState(null);
   const [now, setNow] = useState(() => new Date());
+  const [reservationTab, setReservationTab] = useState(RESERVATION_TAB.ACTIVE);
 
   useEffect(() => {
     const t = setInterval(() => setNow(new Date()), 60_000);
@@ -259,8 +265,22 @@ export default function AdminDashboardPage() {
     month: "2-digit",
     day: "2-digit",
   }).format(now);
-  const todaysArrivals = rows.filter((r) => r.arrivalDate === todayStr);
-  const upcomingArrivals = rows.filter((r) => r.arrivalDate > todayStr);
+  const activeRows = rows.filter(
+    (row) => deriveStatus(row, now) !== STATUS.COMPLETED
+  );
+  const completedRows = rows.filter(
+    (row) => deriveStatus(row, now) === STATUS.COMPLETED
+  );
+  const displayedRows = [...(
+    reservationTab === RESERVATION_TAB.ACTIVE ? activeRows : completedRows
+  )].sort((a, b) => {
+    const aArrival = new Date(`${a.arrivalDate}T${a.arrivalTime || "00:00"}`);
+    const bArrival = new Date(`${b.arrivalDate}T${b.arrivalTime || "00:00"}`);
+    const order = aArrival - bArrival;
+    return reservationTab === RESERVATION_TAB.ACTIVE ? order : -order;
+  });
+  const todaysArrivals = activeRows.filter((r) => r.arrivalDate === todayStr);
+  const upcomingArrivals = activeRows.filter((r) => r.arrivalDate > todayStr);
   const counts = rows.reduce(
     (acc, r) => {
       const s = deriveStatus(r, now);
@@ -438,6 +458,38 @@ export default function AdminDashboardPage() {
               </div>
 
               <div className="mt-8 overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm">
+                <div
+                  className="flex gap-1 border-b border-zinc-200 bg-zinc-50/80 p-2"
+                  role="tablist"
+                  aria-label="Kategorije rezervacija"
+                >
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected={reservationTab === RESERVATION_TAB.ACTIVE}
+                    onClick={() => setReservationTab(RESERVATION_TAB.ACTIVE)}
+                    className={`rounded-xl px-4 py-2 text-sm font-semibold transition ${
+                      reservationTab === RESERVATION_TAB.ACTIVE
+                        ? "bg-white text-zinc-900 shadow-sm ring-1 ring-zinc-200"
+                        : "text-zinc-500 hover:bg-white/70 hover:text-zinc-800"
+                    }`}
+                  >
+                    AKTIVNE ({activeRows.length})
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected={reservationTab === RESERVATION_TAB.COMPLETED}
+                    onClick={() => setReservationTab(RESERVATION_TAB.COMPLETED)}
+                    className={`rounded-xl px-4 py-2 text-sm font-semibold transition ${
+                      reservationTab === RESERVATION_TAB.COMPLETED
+                        ? "bg-white text-zinc-900 shadow-sm ring-1 ring-zinc-200"
+                        : "text-zinc-500 hover:bg-white/70 hover:text-zinc-800"
+                    }`}
+                  >
+                    ZAVRŠENE ({completedRows.length})
+                  </button>
+                </div>
                 <div className="overflow-x-auto">
                   <table className="w-full min-w-[1680px] text-left text-sm">
                     <thead>
@@ -467,7 +519,7 @@ export default function AdminDashboardPage() {
                           </td>
                         </tr>
                       )}
-                      {!loading && rows.length === 0 && (
+                      {!loading && displayedRows.length === 0 && (
                         <tr>
                           <td colSpan={15} className="px-4 py-12 text-center text-zinc-500">
                             Nema rezervacija za prikaz.
@@ -475,7 +527,7 @@ export default function AdminDashboardPage() {
                         </tr>
                       )}
                       {!loading &&
-                        rows.map((row) => {
+                        displayedRows.map((row) => {
                           const status = deriveStatus(row, now);
                           const isCompleted = status === STATUS.COMPLETED;
                           const isUpdating = updatingId === row.id;
