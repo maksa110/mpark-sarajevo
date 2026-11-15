@@ -25,9 +25,9 @@ const LOGO_DATA_URL = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(
 )}`;
 
 const PRICE_BY_LOCALE = {
-  bs: { value: "9 KM", per: "po danu" },
-  en: { value: "9 KM", per: "per day" },
-  de: { value: "9 KM", per: "pro Tag" },
+  bs: { value: "10 KM", per: "po danu" },
+  en: { value: "10 KM", per: "per day" },
+  de: { value: "10 KM", per: "pro Tag" },
 };
 
 const HEADLINE_BY_LOCALE = {
@@ -243,11 +243,12 @@ export default async function OgImage({ params }) {
             </span>
             <span
               style={{
-                fontSize: 110,
+                fontSize: 88,
                 fontWeight: 900,
                 letterSpacing: "-0.04em",
                 lineHeight: 1,
                 marginTop: 8,
+                whiteSpace: "nowrap",
               }}
             >
               {price.value}

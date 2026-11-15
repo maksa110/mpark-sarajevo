@@ -9,33 +9,33 @@
   },
   "seoParkingPrices": {
     "metaTitle": "Sarajevo airport parking prices | M Park",
-    "metaDescription": "M Park private parking rates: KM 9/day (1–9 days), KM 8 (10–14), KM 7 (15+). Short vs long stay value — Sarajevo Airport.",
+    "metaDescription": "M Park private parking rates: KM 10/day (1–9 days), KM 9 (10–14), KM 8 (15+). Short vs long stay value — Sarajevo Airport.",
     "kicker": "M Park Sarajevo · prices intent only",
     "h1": "Sarajevo airport parking prices — tiers and stay comparison",
     "intro": [
       "This page answers one question only: how much does private parking near Sarajevo Airport cost and how rates change by stay length. Security, location, and step-by-step process live on separate URLs.",
-      "M Park uses three tiers based on total stay length: KM 9/day for 1–9 days, KM 8/day for 10–14 days, and KM 7/day for 15 or more days. The selected rate applies to every billable day. Shuttle is bundled into the rate — protection details sit on the safety page."
+      "M Park uses three tiers based on total stay length: KM 10/day for 1–9 days, KM 9/day for 10–14 days, and KM 8/day for 15 or more days. The selected rate applies to every billable day. Shuttle is bundled into the rate — protection details sit on the safety page."
     ],
     "sections": [
       {
         "h2": "Daily tier structure",
         "paragraphs": [
-          "For a total stay of 1–9 days, every billable day costs KM 9. For 10–14 total days, every day costs KM 8; for 15 or more total days, every day costs KM 7. There is no separate shuttle charge — terminal transfer is included.",
+          "For a total stay of 1–9 days, every billable day costs KM 10. For 10–14 total days, every day costs KM 9; for 15 or more total days, every day costs KM 8. There is no separate shuttle charge — terminal transfer is included.",
           "The reservation form counts calendar days between arrival and return and quotes instantly. Enter accurate dates so the total matches your trip."
         ]
       },
       {
         "h2": "Short stays (1–9 days)",
         "paragraphs": [
-          "Weekend or short business trips usually sit in the KM 9/day band. Example: five days = KM 45 total for bay plus included airport shuttle.",
+          "Weekend or short business trips usually sit in the KM 10/day band. Example: five days = KM 50 total for bay plus included airport shuttle.",
           "For taxi comparison see the blog article parking vs taxi — this page stays on tariffs only."
         ]
       },
       {
         "h2": "Medium and long stays (10–20+ days)",
         "paragraphs": [
-          "A total stay of 10–14 days is billed entirely at KM 8/day; a stay of 15 or more days is billed entirely at KM 7/day. Planning a multi-week trip? Read the long-term parking blog guide; here we keep the maths.",
-          "A seventeen-day stay falls in the 15+ tier and costs 17 × KM 7 = KM 119."
+          "A total stay of 10–14 days is billed entirely at KM 9/day; a stay of 15 or more days is billed entirely at KM 8/day. Planning a multi-week trip? Read the long-term parking blog guide; here we keep the maths.",
+          "A seventeen-day stay falls in the 15+ tier and costs 17 × KM 8 = KM 136."
         ]
       },
       {
@@ -57,11 +57,11 @@
     "faqStructured": [
       {
         "question": "What is the rate for seven days?",
-        "answer": "Seven days falls in 1–9 band at KM 9/day — KM 63 total. Exact quote in the form with your dates."
+        "answer": "Seven days falls in 1–9 band at KM 10/day — KM 70 total. Exact quote in the form with your dates."
       },
       {
-        "question": "When does KM 7/day start?",
-        "answer": "When the total billable stay is 15 days or longer, every billable day is charged at KM 7."
+        "question": "When does KM 8/day start?",
+        "answer": "When the total billable stay is 15 days or longer, every billable day is charged at KM 8."
       },
       {
         "question": "Is shuttle extra?",

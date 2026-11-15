@@ -101,7 +101,7 @@
         "h2": "When parking wins",
         "paragraphs": [
           "From day three onward taxi totals often outpace daily parking with shuttle included.",
-          "Exact KM 9/8/7 tiers on the prices page — decision logic here only."
+          "Exact KM 10/9/8 tiers on the prices page — decision logic here only."
         ]
       },
       {
@@ -131,7 +131,7 @@
       },
       {
         "question": "What about seven days?",
-        "answer": "Compare KM 63 (7×9) with multiple taxi runs — parking often wins."
+        "answer": "Compare KM 70 (7×10) with multiple taxi runs — parking often wins."
       },
       {
         "question": "Where to book?",
@@ -191,7 +191,7 @@
     "faqSectionTitle": "FAQ",
     "faqStructured": [
       {
-        "question": "When does KM 7/day start?",
+        "question": "When does KM 8/day start?",
         "answer": "Day 15 — full table on prices page."
       },
       {

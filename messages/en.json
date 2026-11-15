@@ -1,10 +1,10 @@
 {
   "metadata": {
     "title": "Airport Parking Sarajevo | M Park — Book Online",
-    "description": "Private parking at Kasindolskih Žrtava 18, near Sarajevo Airport. Tiered rates 9/8/7 KM per day, 24/7 CCTV, transfer and online booking.",
+    "description": "Private parking at Kasindolskih Žrtava 18, near Sarajevo Airport. Tiered rates 10/9/8 KM per day, 24/7 CCTV, transfer and online booking.",
     "ogTitle": "Private Parking near Sarajevo Airport | M Park",
-    "ogDescription": "Private parking near Sarajevo Airport. Daily tiers 9/8/7 KM, 24/7 surveillance, transfer and online booking.",
-    "twitterDescription": "Private parking near Sarajevo Airport. Tiered rates 9/8/7 KM per day, 24/7 CCTV and online booking.",
+    "ogDescription": "Private parking near Sarajevo Airport. Daily tiers 10/9/8 KM, 24/7 surveillance, transfer and online booking.",
+    "twitterDescription": "Private parking near Sarajevo Airport. Tiered rates 10/9/8 KM per day, 24/7 CCTV and online booking.",
     "ogImageAlt": "M Park Sarajevo – Private parking near Sarajevo Airport",
     "keywords": [
       "airport parking Sarajevo",
@@ -73,7 +73,7 @@
     "lead": "Flying out of Sarajevo? Leave your car at a safe private parking near Sarajevo Airport while you're away.",
     "sub": "The ideal solution for travellers looking for airport parking Sarajevo and parking for travellers Sarajevo with a simple online booking.",
     "priceLabel": "From",
-    "priceValue": "9 KM",
+    "priceValue": "10 KM",
     "priceUnit": "per day",
     "bullets": {
       "security": "24/7 security and CCTV surveillance",
@@ -90,7 +90,7 @@
   },
   "booking": {
     "h2": "Parking reservation",
-    "lead": "Bookings are accepted only through this form — we do not confirm reservations via WhatsApp. Price: 9 KM/day (1–9 days), 8 KM/day (10–14 days), 7 KM/day (15+ days). Enter your details and travel dates. Overnight stay can be arranged on request — mention it when we contact you to confirm.",
+    "lead": "Bookings are accepted only through this form — we do not confirm reservations via WhatsApp. Price: 10 KM/day (1–9 days), 9 KM/day (10–14 days), 8 KM/day (15+ days). Enter your details and travel dates. Overnight stay can be arranged on request — mention it when we contact you to confirm.",
     "paymentNote": "Payment in cash or by card on arrival.",
     "liabilityNotice": "Vehicles are parked at the owner's risk. This notice does not exclude or limit M Park's liability where it cannot be excluded or limited under applicable law.",
     "success": "Thank you! Your reservation has been received. We’ve sent a confirmation to your email. We may contact you shortly with more details.",
@@ -201,17 +201,17 @@
     "tiers": {
       "t1": {
         "title": "1–9 days",
-        "price": "9 KM",
+        "price": "10 KM",
         "tagline": "Standard daily rate"
       },
       "t2": {
         "title": "10–14 days",
-        "price": "8 KM",
+        "price": "9 KM",
         "tagline": "Save 1 KM per day"
       },
       "t3": {
         "title": "15+ days",
-        "price": "7 KM",
+        "price": "8 KM",
         "tagline": "Lowest daily rate"
       }
     },
@@ -223,7 +223,7 @@
   },
   "gallery": {
     "h2": "Gallery of safe private parking near Sarajevo Airport",
-    "lead": "See our private parking Sarajevo: fenced, under 24/7 CCTV surveillance, with a free transfer service to Sarajevo Airport. Safe airport parking for travellers — tiered daily pricing (9/8/7 KM by length of stay).",
+    "lead": "See our private parking Sarajevo: fenced, under 24/7 CCTV surveillance, with a free transfer service to Sarajevo Airport. Safe airport parking for travellers — tiered daily pricing (10/9/8 KM by length of stay).",
     "items": {
       "zone": {
         "alt": "private parking Sarajevo Airport safe parking zone",
@@ -276,7 +276,7 @@
       },
       {
         "q": "How much does parking cost?",
-        "a": "Prices are transparent and depend on the length of stay: 9 KM per day for 1–9 days, 8 KM per day for 10–14 days, and 7 KM per day for 15 or more days. The longer you leave your vehicle at our private parking near Sarajevo Airport, the lower the daily rate. The price includes 24/7 CCTV surveillance and a free transfer to the airport."
+        "a": "Prices are transparent and depend on the length of stay: 10 KM per day for 1–9 days, 9 KM per day for 10–14 days, and 8 KM per day for 15 or more days. The longer you leave your vehicle at our private parking near Sarajevo Airport, the lower the daily rate. The price includes 24/7 CCTV surveillance and a free transfer to the airport."
       },
       {
         "q": "Is overnight stay available with the parking?",
@@ -299,7 +299,7 @@
   "location": {
     "h2": "Location",
     "leadStrong": "Close to Sarajevo Airport",
-    "leadRest": ". M Park is a private parking near Sarajevo Airport for travellers: while you travel, your vehicle stays with us at transparent prices (from 7 KM per day). The exact address and instructions arrive after your online booking.",
+    "leadRest": ". M Park is a private parking near Sarajevo Airport for travellers: while you travel, your vehicle stays with us at transparent prices (from 8 KM per day). The exact address and instructions arrive after your online booking.",
     "secondary": "If you're looking for <strong>airport parking Sarajevo</strong> or <strong>parking for travellers</strong> on the way to your gate, the location is set up for fast access to Sarajevo Airport.",
     "extra": "In addition to our parking service, an overnight stay is also possible at the apartment located right next to the parking lot.",
     "mapTitle": "M Park Sarajevo – map near Sarajevo Airport"

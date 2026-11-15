@@ -1,7 +1,7 @@
 {
   "seoParkingPrices": {
     "metaTitle": "Sarajevo airport parking prices | M Park",
-    "metaDescription": "Sarajevo Airport parking prices: 9 KM/day (1–9 days), 8 KM/day (10–14 days), 7 KM/day (15+ days). Private parking near the terminal with CCTV, transfer & online booking.",
+    "metaDescription": "Sarajevo Airport parking prices: 10 KM/day (1–9 days), 9 KM/day (10–14 days), 8 KM/day (15+ days). Private parking near the terminal with CCTV, transfer & online booking.",
     "metaKeywords": [
       "Sarajevo airport parking price",
       "private parking Sarajevo airport cost",
@@ -11,14 +11,14 @@
     "kicker": "M Park Sarajevo · private parking near Sarajevo Airport",
     "h1": "Sarajevo Airport parking prices – tiers, what’s included, and how to book",
     "intro": [
-      "When you search for Sarajevo Airport parking, you usually want two things first: a predictable daily cost and no surprise charges after your trip. M Park Sarajevo uses three simple tiers—9 KM/day for 1–9 days, 8 KM/day for 10–14 days, and 7 KM/day from day 15—near Sarajevo Airport so you know what you pay before you drop off your car.",
+      "When you search for Sarajevo Airport parking, you usually want two things first: a predictable daily cost and no surprise charges after your trip. M Park Sarajevo uses three simple tiers—10 KM/day for 1–9 days, 9 KM/day for 10–14 days, and 8 KM/day from day 15—near Sarajevo Airport so you know what you pay before you drop off your car.",
       "This guide explains how our tariffs work for travellers, what is bundled into the rate (including CCTV and a complimentary ride to the terminal), and why booking ahead beats scrambling for space during peak travel windows."
     ],
     "sections": [
       {
         "h2": "How to read our parking tiers",
         "paragraphs": [
-          "Parking is both a cost and a logistics decision: while you fly, your vehicle should stay in a controlled area with clear accountability. Our rate depends on the length of stay—1–9 days at 9 KM/day, 10–14 days at 8 KM/day, and from day 15 at 7 KM/day.",
+          "Parking is both a cost and a logistics decision: while you fly, your vehicle should stay in a controlled area with clear accountability. Our rate depends on the length of stay—1–9 days at 10 KM/day, 10–14 days at 9 KM/day, and from day 15 at 8 KM/day.",
           "What matters is what’s included: at M Park Sarajevo, CCTV and an organised airport transfer are part of the offer so you are not hunting last‑minute solutions by the terminal.",
           "You can also see live tier ranges and a quote on the homepage booking form—use this page when you want context before you reserve."
         ]
@@ -52,7 +52,7 @@
     "faqStructured": [
       {
         "question": "What is the daily parking rate?",
-        "answer": "KM 9/day for 1–9 days, KM 8 for 10–14 days, KM 7 from day 15. The booking form quotes your exact stay instantly."
+        "answer": "KM 10/day for 1–9 days, KM 9 for 10–14 days, KM 8 from day 15. The booking form quotes your exact stay instantly."
       },
       {
         "question": "Is the shuttle included in the price?",
@@ -64,7 +64,7 @@
       },
       {
         "question": "How do longer stays reduce cost?",
-        "answer": "A total stay of 10–14 days is billed entirely at KM 8/day; a stay of 15 or more days is billed entirely at KM 7/day. See the long-term parking guide for multi-week trips."
+        "answer": "A total stay of 10–14 days is billed entirely at KM 9/day; a stay of 15 or more days is billed entirely at KM 8/day. See the long-term parking guide for multi-week trips."
       },
       {
         "question": "How do I book at these rates?",
@@ -341,7 +341,7 @@
         "paragraphs": [
           "Exact pickup points, key handovers, or payment timing are always confirmed with your booking because night flights and long stays sometimes need tailoring.",
           "Our yard is at Kasindolskih Žrtava 18, near Sarajevo Airport — CCTV-covered with a shuttle ride to the terminal included for stays booked here.",
-          "The homepage estimator shows tiers: KM 9 / day for 1–9 days, KM 8 / day for 10–14, KM 7 / day from day 15 onward (convertible-mark pricing shown in the UI)."
+          "The homepage estimator shows tiers: KM 10 / day for 1–9 days, KM 9 / day for 10–14, KM 8 / day from day 15 onward (convertible-mark pricing shown in the UI)."
         ]
       }
     ],
@@ -485,7 +485,7 @@
   },
   "seoLongTermParking": {
     "metaTitle": "Long-term Sarajevo airport parking | M Park Sarajevo",
-    "metaDescription": "Multi-week private parking close to Sarajevo Airport — tiered KM 9 / KM 8 / KM 7 daily rates with CCTV coverage and shuttle. Book online.",
+    "metaDescription": "Multi-week private parking close to Sarajevo Airport — tiered KM 10 / KM 9 / KM 8 daily rates with CCTV coverage and shuttle. Book online.",
     "metaKeywords": [
       "long term airport parking sarajevo",
       "sarajevo airport parking weekly",
@@ -501,7 +501,7 @@
       {
         "h2": "Tier recap for stretched stays",
         "paragraphs": [
-          "A total stay of 1–9 days is billed entirely at KM 9/day, 10–14 total days at KM 8/day, and 15 or more total days at KM 7/day — CCTV and shuttle remain the same in every bracket.",
+          "A total stay of 1–9 days is billed entirely at KM 10/day, 10–14 total days at KM 9/day, and 15 or more total days at KM 8/day — CCTV and shuttle remain the same in every bracket.",
           "The booking engine derives counts automatically once both timestamps exist; screenshots of quotes help finance teams approving travel allowances.",
           "Longer horizons often correlate with Diaspora rotations and consulting rotations — aligning predictable daily burn matters when finance audits receipts."
         ]
@@ -527,7 +527,7 @@
     "faqStructured": [
       {
         "question": "When does the lower daily rate apply?",
-        "answer": "For a total stay of 10–14 days, every day is KM 8; for 15 or more days, every day is KM 7 — with the same CCTV and shuttle package."
+        "answer": "For a total stay of 10–14 days, every day is KM 9; for 15 or more days, every day is KM 8 — with the same CCTV and shuttle package."
       },
       {
         "question": "Can I leave the car for several weeks?",

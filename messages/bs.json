@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "title": "Privatni parking Aerodrom Sarajevo | M Park – od 9 KM/dan",
-    "description": "Privatni parking na Kasindolskih Žrtava 18, blizu Aerodroma Sarajevo. Tarife 9/8/7 KM po danu, 24/7 nadzor, transfer i online rezervacija.",
-    "ogTitle": "Privatni parking Aerodrom Sarajevo | M Park – od 9 KM/dan",
-    "ogDescription": "Privatni parking blizu aerodroma: tarife 9/8/7 KM po danu, 24/7 nadzor, transfer i online rezervacija.",
-    "twitterDescription": "Privatni parking Sarajevo kod aerodroma. Tarife 9/8/7 KM po danu, 24/7 nadzor i online rezervacija.",
+    "title": "Privatni parking Aerodrom Sarajevo | M Park – od 10 KM/dan",
+    "description": "Privatni parking na Kasindolskih Žrtava 18, blizu Aerodroma Sarajevo. Tarife 10/9/8 KM po danu, 24/7 nadzor, transfer i online rezervacija.",
+    "ogTitle": "Privatni parking Aerodrom Sarajevo | M Park – od 10 KM/dan",
+    "ogDescription": "Privatni parking blizu aerodroma: tarife 10/9/8 KM po danu, 24/7 nadzor, transfer i online rezervacija.",
+    "twitterDescription": "Privatni parking Sarajevo kod aerodroma. Tarife 10/9/8 KM po danu, 24/7 nadzor i online rezervacija.",
     "ogImageAlt": "M Park Sarajevo – Privatni parking blizu Aerodroma Sarajevo",
     "keywords": [
       "parking aerodrom sarajevo",
@@ -73,7 +73,7 @@
     "lead": "Putujete iz Sarajeva? Ostavite svoje vozilo na sigurnom privatnom parkingu blizu Aerodroma Sarajevo dok ste na putu.",
     "sub": "Idealno rješenje za putnike koji traže parking aerodrom Sarajevo i parking za putnike Sarajevo uz jednostavnu online rezervaciju.",
     "priceLabel": "Već od",
-    "priceValue": "9 KM",
+    "priceValue": "10 KM",
     "priceUnit": "po danu",
     "bullets": {
       "security": "24/7 sigurnost i video nadzor",
@@ -90,7 +90,7 @@
   },
   "booking": {
     "h2": "Rezervacija parkinga",
-    "lead": "Rezervacija isključivo putem ove forme — ne šaljemo termine preko WhatsAppa. Cijena: 9 KM/dan (1–9 dana), 8 KM/dan (10–14 dana), 7 KM/dan (15+ dana). Unesite podatke i datume putovanja. Prenoćište je moguće uz prethodni dogovor — navedite kada vas tim kontaktira radi potvrde.",
+    "lead": "Rezervacija isključivo putem ove forme — ne šaljemo termine preko WhatsAppa. Cijena: 10 KM/dan (1–9 dana), 9 KM/dan (10–14 dana), 8 KM/dan (15+ dana). Unesite podatke i datume putovanja. Prenoćište je moguće uz prethodni dogovor — navedite kada vas tim kontaktira radi potvrde.",
     "paymentNote": "Plaćanje gotovinom ili karticom pri dolasku.",
     "liabilityNotice": "Vozila se parkiraju na vlastitu odgovornost. Ova obavijest ne isključuje niti ograničava odgovornost M Parka u slučajevima u kojima se ona ne može isključiti ili ograničiti prema važećim propisima.",
     "success": "Hvala! Rezervacija je zaprimljena. Poslali smo potvrdu na vašu email adresu. Uskoro vas možemo kontaktirati radi dodatnih informacija.",
@@ -201,17 +201,17 @@
     "tiers": {
       "t1": {
         "title": "1–9 dana",
-        "price": "9 KM",
+        "price": "10 KM",
         "tagline": "Standardna dnevna tarifa"
       },
       "t2": {
         "title": "10–14 dana",
-        "price": "8 KM",
+        "price": "9 KM",
         "tagline": "Ušteda 1 KM po danu"
       },
       "t3": {
         "title": "15+ dana",
-        "price": "7 KM",
+        "price": "8 KM",
         "tagline": "Najpovoljnija dnevna cijena"
       }
     },
@@ -223,7 +223,7 @@
   },
   "gallery": {
     "h2": "Galerija sigurnog privatnog parkinga Aerodrom Sarajevo",
-    "lead": "Pogledajte naš privatni parking Sarajevo: ograđen, pod 24/7 video nadzorom, uz besplatan transfer do Aerodroma Sarajevo. Siguran parking aerodrom za putnike — parking aerodrom Sarajevo cijena po danu ovisno o dužini boravka (9/8/7 KM).",
+    "lead": "Pogledajte naš privatni parking Sarajevo: ograđen, pod 24/7 video nadzorom, uz besplatan transfer do Aerodroma Sarajevo. Siguran parking aerodrom za putnike — parking aerodrom Sarajevo cijena po danu ovisno o dužini boravka (10/9/8 KM).",
     "items": {
       "zone": {
         "alt": "privatni parking Aerodrom Sarajevo sigurna parking zona",
@@ -276,7 +276,7 @@
       },
       {
         "q": "Koliko košta parking?",
-        "a": "Cijene su transparentne i ovise o trajanju boravka: 9 KM po danu za 1–9 dana, 8 KM po danu za 10–14 dana i 7 KM po danu za 15 i više dana. Što duže ostavite vozilo na našem privatnom parkingu Sarajevo blizu aerodroma, to je niža dnevna tarifa. U cijenu su uključeni 24/7 video nadzor i besplatan transfer do Aerodroma Sarajevo."
+        "a": "Cijene su transparentne i ovise o trajanju boravka: 10 KM po danu za 1–9 dana, 9 KM po danu za 10–14 dana i 8 KM po danu za 15 i više dana. Što duže ostavite vozilo na našem privatnom parkingu Sarajevo blizu aerodroma, to je niža dnevna tarifa. U cijenu su uključeni 24/7 video nadzor i besplatan transfer do Aerodroma Sarajevo."
       },
       {
         "q": "Je li moguće prenoćište uz parking?",
@@ -299,7 +299,7 @@
   "location": {
     "h2": "Lokacija",
     "leadStrong": "Blizu Aerodroma Sarajevo",
-    "leadRest": ". M Park je privatni parking blizu Aerodroma Sarajevo namijenjen putnicima: dok putujete, vozilo ostaje kod nas po transparentnim cijenama (od 7 KM po danu). Tačna adresa i upute stižu nakon online rezervacije.",
+    "leadRest": ". M Park je privatni parking blizu Aerodroma Sarajevo namijenjen putnicima: dok putujete, vozilo ostaje kod nas po transparentnim cijenama (od 8 KM po danu). Tačna adresa i upute stižu nakon online rezervacije.",
     "secondary": "Ako tražite <strong>parking aerodrom Sarajevo</strong> ili <strong>parking za putnike</strong> uz put do izlaza na let, lokacija je prilagođena brzom dolasku na Aerodrom Sarajevo.",
     "extra": "Uz našu parking uslugu, moguć je i noćni boravak u apartmanu koji se nalazi odmah pored parkinga.",
     "mapTitle": "M Park Sarajevo – mapa u blizini Aerodroma Sarajevo"
@@ -387,8 +387,8 @@
     "label": "Rezerviši parking"
   },
   "seoParkingPrices": {
-    "metaTitle": "Cijene parkinga Aerodrom Sarajevo – 9/8/7 KM | M Park",
-    "metaDescription": "Tarife po danu: 9 KM (1–9 dana), 8 KM (10–14), 7 KM (15+). Transparentne cijene privatnog parkinga uz transfer i online rezervaciju.",
+    "metaTitle": "Cijene parkinga Aerodrom Sarajevo – 10/9/8 KM | M Park",
+    "metaDescription": "Tarife po danu: 10 KM (1–9 dana), 9 KM (10–14), 8 KM (15+). Transparentne cijene privatnog parkinga uz transfer i online rezervaciju.",
     "metaKeywords": [
       "parking aerodrom Sarajevo cijena",
       "koliko košta parking kod aerodroma Sarajevo",
@@ -407,7 +407,7 @@
       {
         "h2": "Kako čitati tarife privatnog parkinga kod Aerodroma Sarajevo",
         "paragraphs": [
-          "Jasna struktura tarifa za privatni parking Sarajevo: 9 KM po danu za 1–9 dana boravka, 8 KM po danu za 10–14 dana i 7 KM po danu od 15. dana nadalje. Većina putnika sagledava parking kao „trošak leta“, ali je zapravo sigurnosna i logistička odluka: dok ste u avionu ili na putovanju, vaše vozilo treba biti na mjestu gdje je kontrolisan pristup i gdje znate ko odgovara za prostor. Kod nas je cijena vezana za broj dana boravka — duži boravci dobijaju nižu dnevnu jedinicu jer nagradimo duže povjerenje.",
+          "Jasna struktura tarifa za privatni parking Sarajevo: 10 KM po danu za 1–9 dana boravka, 9 KM po danu za 10–14 dana i 8 KM po danu od 15. dana nadalje. Većina putnika sagledava parking kao „trošak leta“, ali je zapravo sigurnosna i logistička odluka: dok ste u avionu ili na putovanju, vaše vozilo treba biti na mjestu gdje je kontrolisan pristup i gdje znate ko odgovara za prostor. Kod nas je cijena vezana za broj dana boravka — duži boravci dobijaju nižu dnevnu jedinicu jer nagradimo duže povjerenje.",
           "Također je bitno razumjeti šta je uračunato: kod M Park Sarajevo u cijenu ulazi video nadzor i besplatan transfer do Aerodroma Sarajevo kako biste stigli na let bez paničnog traženja dodatnog parkinga pred terminalom. To je razlika u odnosu na sitacije gdje plaćate samo „mjesto“, a prevoz i sigurnost dolaze kao dodatak.",
           "Ako želite brzu provjeru prije čitanja detalja, na početnoj stranici i u formi rezervacije vidite iste tarifne opsege i procjenu po danima — ovdje objašnjavamo šta svaka stopa znači i šta je uračunato u cijenu."
         ]
@@ -442,7 +442,7 @@
     "faqStructured": [
       {
         "question": "Koliko košta parking po danu?",
-        "answer": "9 KM po danu za ukupan boravak od 1–9 dana, 8 KM po danu za ukupno 10–14 dana i 7 KM po danu za ukupno 15 ili više dana. Odabrana stopa važi za svaki obračunati dan."
+        "answer": "10 KM po danu za ukupan boravak od 1–9 dana, 9 KM po danu za ukupno 10–14 dana i 8 KM po danu za ukupno 15 ili više dana. Odabrana stopa važi za svaki obračunati dan."
       },
       {
         "question": "Da li je shuttle uračunat u cijenu?",
@@ -454,7 +454,7 @@
       },
       {
         "question": "Kako duži boravak smanjuje cijenu?",
-        "answer": "Ako ukupan boravak traje 10–14 dana, svih dana računa se po 8 KM; za 15 ili više dana svih dana računa se po 7 KM. Detalji su na stranici dugoročnog parkinga."
+        "answer": "Ako ukupan boravak traje 10–14 dana, svih dana računa se po 9 KM; za 15 ili više dana svih dana računa se po 8 KM. Detalji su na stranici dugoročnog parkinga."
       },
       {
         "question": "Kako rezervisati po ovim cijenama?",
@@ -735,7 +735,7 @@
         "paragraphs": [
           "Pravila usluge (npr. plaćanje ili radno vrijeme za predaju ključa) uvijek potvrđujemo uz vašu konkretnu rezervaciju, jer se termin i dužina boravka mogu razlikovati.",
           "Za opšte planiranje puta dovoljno je znati da je M Park Sarajevo privatni parking na adresi Kasindolskih Žrtava 18, namijenjen putnicima uz Aerodrom Sarajevo, uz video nadzor i besplatan transfer do terminala kao dio ponude.",
-          "Početnica sajta sadrži brzu rezervacionu formu sa procjenom tarife po danu (9 KM za 1–9 dana, 8 KM za 10–14 dana i 7 KM od 15. dana naviše)."
+          "Početnica sajta sadrži brzu rezervacionu formu sa procjenom tarife po danu (10 KM za 1–9 dana, 9 KM za 10–14 dana i 8 KM od 15. dana naviše)."
         ]
       }
     ],
@@ -767,7 +767,7 @@
       },
       {
         "question": "Kako se plaća?",
-        "answer": "Način i trenutak plaćanja (npr. gotovina pri preuzimanju ili drugi dogovor) potvrđujemo uz rezervaciju kako ne bi bilo nesporazuma. U svakom slučaju tarifni opsezi (9/8/7 KM po danu) unaprijed vidite u formi prije slanja zahtjeva."
+        "answer": "Način i trenutak plaćanja (npr. gotovina pri preuzimanju ili drugi dogovor) potvrđujemo uz rezervaciju kako ne bi bilo nesporazuma. U svakom slučaju tarifni opsezi (10/9/8 KM po danu) unaprijed vidite u formi prije slanja zahtjeva."
       },
       {
         "question": "Da li parking radi 24/7?",
@@ -878,8 +878,8 @@
     ]
   },
   "seoLongTermParking": {
-    "metaTitle": "Dugoročni parking uz aerodrom – od 7 KM/dan | M Park",
-    "metaDescription": "Dugoročni parking kod Aerodroma Sarajevo za putnike: tarife 9 KM (1–9 dana), 8 KM (10–14 dana), 7 KM (15+ dana), sigurnost, transfer i online rezervacija.",
+    "metaTitle": "Dugoročni parking uz aerodrom – od 8 KM/dan | M Park",
+    "metaDescription": "Dugoročni parking kod Aerodroma Sarajevo za putnike: tarife 10 KM (1–9 dana), 9 KM (10–14 dana), 8 KM (15+ dana), sigurnost, transfer i online rezervacija.",
     "metaKeywords": [
       "dugoročni parking aerodrom sarajevo",
       "parking aerodrom sarajevo duži boravak",
@@ -895,7 +895,7 @@
       {
         "h2": "Tarife kada ostavljate automobil na više dana",
         "paragraphs": [
-          "Struktura cijena prema ukupnom boravku: 9 KM po danu za 1–9 dana, 8 KM po danu za 10–14 dana i 7 KM po danu za 15 ili više dana. Odabrana stopa važi za svaki obračunati dan uz isti paket nadzora i transfera.",
+          "Struktura cijena prema ukupnom boravku: 10 KM po danu za 1–9 dana, 9 KM po danu za 10–14 dana i 8 KM po danu za 15 ili više dana. Odabrana stopa važi za svaki obračunati dan uz isti paket nadzora i transfera.",
           "Forma uz rezervaciju sama računa broj kalendarskih dana boravka i prikazuje procjenu kako znate ukupan okvir troška prije dolaska.",
           "Za duže putovanje to znači predvidljiv dnevni trošak bez skrivenih stavki — vidite procjenu u formi čim unesete datume dolaska i povratka."
         ]
@@ -921,7 +921,7 @@
     "faqStructured": [
       {
         "question": "Od koliko dana važi niža dnevna cijena?",
-        "answer": "Za ukupan boravak od 10–14 dana tarifa je 8 KM za svaki obračunati dan, a za 15 ili više dana 7 KM za svaki dan — uz isti paket nadzora i transfera."
+        "answer": "Za ukupan boravak od 10–14 dana tarifa je 9 KM za svaki obračunati dan, a za 15 ili više dana 8 KM za svaki dan — uz isti paket nadzora i transfera."
       },
       {
         "question": "Mogu li ostaviti auto na više sedmica?",

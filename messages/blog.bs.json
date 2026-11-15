@@ -101,7 +101,7 @@
         "h2": "Kada parking preuzima prednost",
         "paragraphs": [
           "Od trećeg dana nadalje zbroj taksi vožnji raste brže od dnevne tarife parkinga s uključenim shuttleom.",
-          "Tačne tarife (9/8/7 KM) na stranici cijena — ovdje samo logika odluke."
+          "Tačne tarife (10/9/8 KM) na stranici cijena — ovdje samo logika odluke."
         ]
       },
       {
@@ -131,7 +131,7 @@
       },
       {
         "question": "Šta za sedam dana?",
-        "answer": "Usporedite KM 63 (7×9) s više taksi vožnji — često parking pobijedi."
+        "answer": "Usporedite KM 70 (7×10) s više taksi vožnji — često parking pobijedi."
       },
       {
         "question": "Gdje rezervisati?",
@@ -191,7 +191,7 @@
     "faqSectionTitle": "Česta pitanja",
     "faqStructured": [
       {
-        "question": "Od kada važi 7 KM/dan?",
+        "question": "Od kada važi 8 KM/dan?",
         "answer": "Od 15. dana — vidi stranicu cijena za punu tabelu."
       },
       {
