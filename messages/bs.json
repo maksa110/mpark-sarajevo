@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "title": "Privatni parking Aerodrom Sarajevo | M Park – od 10 KM/dan",
-    "description": "Privatni parking na Kasindolskih Žrtava 18, blizu Aerodroma Sarajevo. Tarife 10/9/8 KM po danu, 24/7 nadzor, transfer i online rezervacija.",
-    "ogTitle": "Privatni parking Aerodrom Sarajevo | M Park – od 10 KM/dan",
-    "ogDescription": "Privatni parking blizu aerodroma: tarife 10/9/8 KM po danu, 24/7 nadzor, transfer i online rezervacija.",
+    "title": "Privatni parking Aerodrom Sarajevo | M Park – 10/9/8 KM/dan",
+    "description": "Privatni parking na Kasindolskih Žrtava 18, blizu Aerodroma Sarajevo. Tarife 10/9/8 KM po danu prema dužini boravka, 24/7 nadzor, transfer i online rezervacija.",
+    "ogTitle": "Privatni parking Aerodrom Sarajevo | M Park – 10/9/8 KM/dan",
+    "ogDescription": "Privatni parking blizu aerodroma: 10 KM/dan (1–9 dana), 9 KM (10–14), 8 KM (15+). 24/7 nadzor i transfer.",
     "twitterDescription": "Privatni parking Sarajevo kod aerodroma. Tarife 10/9/8 KM po danu, 24/7 nadzor i online rezervacija.",
     "ogImageAlt": "M Park Sarajevo – Privatni parking blizu Aerodroma Sarajevo",
     "keywords": [
@@ -73,8 +73,9 @@
     "lead": "Putujete iz Sarajeva? Ostavite svoje vozilo na sigurnom privatnom parkingu blizu Aerodroma Sarajevo dok ste na putu.",
     "sub": "Idealno rješenje za putnike koji traže parking aerodrom Sarajevo i parking za putnike Sarajevo uz jednostavnu online rezervaciju.",
     "priceLabel": "Već od",
-    "priceValue": "10 KM",
+    "priceValue": "8 KM",
     "priceUnit": "po danu",
+    "priceQualifier": "za boravak od 15 ili više dana",
     "bullets": {
       "security": "24/7 sigurnost i video nadzor",
       "near": "Blizu Aerodroma Sarajevo",

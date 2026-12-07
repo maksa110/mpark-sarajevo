@@ -73,8 +73,9 @@
     "lead": "Sie fliegen ab Sarajevo? Lassen Sie Ihr Fahrzeug auf einem sicheren privaten Parkplatz nahe Flughafen Sarajevo, während Sie unterwegs sind.",
     "sub": "Die ideale Lösung für Reisende, die Parkplatz Flughafen Sarajevo und Parkplatz für Reisende Sarajevo mit einfacher Online-Buchung suchen.",
     "priceLabel": "Ab",
-    "priceValue": "10 KM",
+    "priceValue": "8 KM",
     "priceUnit": "pro Tag",
+    "priceQualifier": "ab 15 Tagen Aufenthalt",
     "bullets": {
       "security": "24/7 Sicherheit und Videoüberwachung",
       "near": "Nahe Flughafen Sarajevo",

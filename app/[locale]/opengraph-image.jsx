@@ -25,9 +25,9 @@ const LOGO_DATA_URL = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(
 )}`;
 
 const PRICE_BY_LOCALE = {
-  bs: { value: "10 KM", per: "po danu" },
-  en: { value: "10 KM", per: "per day" },
-  de: { value: "10 KM", per: "pro Tag" },
+  bs: { value: "8 KM", per: "po danu · 15+ dana" },
+  en: { value: "8 KM", per: "per day · 15+ days" },
+  de: { value: "8 KM", per: "pro Tag · ab 15 Tagen" },
 };
 
 const HEADLINE_BY_LOCALE = {

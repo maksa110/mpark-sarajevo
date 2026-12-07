@@ -92,7 +92,7 @@ export default async function Hero() {
           className="mx-auto mt-7 flex max-w-2xl flex-col items-center justify-center gap-4 motion-safe:animate-fade-up sm:flex-row sm:gap-6"
           style={{ animationDelay: "440ms" }}
         >
-          <div className="inline-flex items-baseline gap-2 rounded-2xl bg-white/10 px-5 py-3 ring-1 ring-white/15 backdrop-blur transition hover:bg-white/15 motion-reduce:transition-none">
+          <div className="inline-flex flex-wrap items-baseline gap-x-2 gap-y-1 rounded-2xl bg-white/10 px-5 py-3 ring-1 ring-white/15 backdrop-blur transition hover:bg-white/15 motion-reduce:transition-none">
             <span className="text-xs font-semibold uppercase tracking-wider text-white/75">
               {t("priceLabel")}
             </span>
@@ -101,6 +101,9 @@ export default async function Hero() {
             </span>
             <span className="text-sm font-semibold text-white/80">
               {t("priceUnit")}
+            </span>
+            <span className="basis-full text-xs text-white/75">
+              {t("priceQualifier")}
             </span>
           </div>
           <ul className="w-full max-w-xl space-y-2 rounded-2xl bg-black/20 px-5 py-4 text-left text-sm text-white/90 ring-1 ring-white/10 backdrop-blur sm:flex-1">
